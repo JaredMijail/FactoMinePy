@@ -1,0 +1,1 @@
+El proposito de esta libreria es tener un equivalente de FactoMineR, en python, soportando todas sus funciones, usando los recursos computacionales de forma optima y con soporte para procesamiento en GPU
