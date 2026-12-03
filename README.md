@@ -1,1 +1,1 @@
-El proposito de esta libreria es tener un equivalente de FactoMineR, en python, soportando todas sus funciones, usando los recursos computacionales de forma optima y con soporte para procesamiento en GPU
+This project aims to port FactoMineR in its entirety to Python, providing functional equivalents for all of its methods and post-hoc tools while engineering the architecture for high computational performance and GPU acceleration.

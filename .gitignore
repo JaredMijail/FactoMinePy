@@ -1,0 +1,12 @@
+# Local clone of the original R package, used only as a reference.
+/FactoMineR/
+
+# Python caches and virtual environments.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
